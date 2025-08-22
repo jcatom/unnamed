@@ -1,0 +1,21 @@
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation('com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery') {
+        exclude module: 'nacos-client'
+    }
+    implementation('com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config') {
+        exclude module: 'nacos-client'
+    }
+    implementation('com.alibaba.nacos:nacos-client:3.0.2') {
+        exclude group: 'com.alibaba.nacos', module: 'nacos-logback-adapter-12'
+        exclude group: 'com.alibaba.nacos', module: 'logback-adapter'
+    }
+    implementation 'com.mysql:mysql-connector-j'
+    implementation project(":common:data:mybatis-plus:common-mybatis-plus-config")
+    implementation project(":common:data:mybatis-plus:common-mybatis-plus-model")
+    implementation project(":common:security:security-service")
+    implementation project(':common:security:security-model')
+
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}

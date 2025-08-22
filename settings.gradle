@@ -1,0 +1,10 @@
+rootProject.name = 'unnamed'
+include 'gateway'
+include 'auth'
+
+include ':common:data:mybatis-plus:common-mybatis-plus-config'
+include ':common:data:mybatis-plus:common-mybatis-plus-model'
+
+include ':common:security:security-service'
+include ':common:security:security-client'
+include ':common:security:security-model'

@@ -1,0 +1,5 @@
+dependencies {
+    compileOnly 'org.springframework:spring-webmvc'
+    compileOnly 'jakarta.servlet:jakarta.servlet-api'
+    api 'org.springframework.boot:spring-boot-starter-security'
+}

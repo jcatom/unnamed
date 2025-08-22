@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/auth" />
+            <option value="$PROJECT_DIR$/common" />
+            <option value="$PROJECT_DIR$/common/data" />
+            <option value="$PROJECT_DIR$/common/data/mybatis-plus" />
+            <option value="$PROJECT_DIR$/common/data/mybatis-plus/common-mybatis-plus-config" />
+            <option value="$PROJECT_DIR$/common/data/mybatis-plus/common-mybatis-plus-model" />
+            <option value="$PROJECT_DIR$/common/security" />
+            <option value="$PROJECT_DIR$/common/security/security-client" />
+            <option value="$PROJECT_DIR$/common/security/security-model" />
+            <option value="$PROJECT_DIR$/common/security/security-service" />
+            <option value="$PROJECT_DIR$/gateway" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

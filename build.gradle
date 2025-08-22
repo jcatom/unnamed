@@ -1,0 +1,69 @@
+plugins {
+    id 'idea'
+    id 'java-library'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.jml1024'
+version = '1.0-SNAPSHOT'
+
+ext {
+    springBootVersion = '3.5.3'
+    springCloudVersion = '2025.0.0'
+    springCloudAlibabaVersion = '2023.0.3.3'
+    junitBomVersion = '5.13.3'
+    MySQLConnectorJVersion = '9.4.0'
+    mybatisPlusBomVersion = '3.5.12'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+subprojects {
+    apply plugin: 'idea'
+    apply plugin: 'java-library'
+    apply plugin: 'io.spring.dependency-management'
+
+    group = 'com.jml1024'
+    version = '1.0-SNAPSHOT'
+
+    repositories {
+        mavenLocal()
+        mavenCentral()
+    }
+
+    dependencyManagement {
+        imports {
+            mavenBom "org.springframework.boot:spring-boot-dependencies:${springBootVersion}"
+            mavenBom "org.springframework.cloud:spring-cloud-dependencies:${springCloudVersion}"
+            mavenBom "com.alibaba.cloud:spring-cloud-alibaba-dependencies:$springCloudAlibabaVersion"
+            mavenBom "com.baomidou:mybatis-plus-bom:$mybatisPlusBomVersion"
+            mavenBom "org.junit:junit-bom:$junitBomVersion"
+        }
+        dependencies {
+            dependency "com.mysql:mysql-connector-j:$MySQLConnectorJVersion"
+        }
+    }
+
+    dependencies {
+        compileOnly 'org.projectlombok:lombok'
+        annotationProcessor 'org.projectlombok:lombok'
+
+        testCompileOnly 'org.projectlombok:lombok'
+        testAnnotationProcessor 'org.projectlombok:lombok'
+
+        testImplementation 'org.junit.jupiter:junit-jupiter'
+        testImplementation 'org.junit.platform:junit-platform-launcher'
+    }
+
+    test {
+        useJUnitPlatform()
+
+        // 可选：添加测试日志输出
+        testLogging {
+            events "passed", "skipped", "failed"
+        }
+    }
+}

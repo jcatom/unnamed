@@ -1,0 +1,64 @@
+2025-07-23 16:09:52.200 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2025-07-23 16:09:52.204 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2025-07-23 16:09:52.206 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,55] - Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2025-07-23 16:09:52.213 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+2025-07-23 16:09:52.219 [,,] [background-preinit] INFO  o.h.validator.internal.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-23 16:09:53.059 [,,] [main] INFO  com.jml1024.Gateway - [logStartupProfileInfo,658] - The following 1 profile is active: "dev"
+2025-07-23 16:09:53.740 [,,] [main] INFO  o.s.cloud.context.scope.GenericScope - [setSerializationId,280] - BeanFactory id=cdd75c4e-0b5e-3c39-ab23-364e060028ea
+2025-07-23 16:09:54.845 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [After]
+2025-07-23 16:09:54.846 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Before]
+2025-07-23 16:09:54.846 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Between]
+2025-07-23 16:09:54.846 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Cookie]
+2025-07-23 16:09:54.846 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Header]
+2025-07-23 16:09:54.846 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Host]
+2025-07-23 16:09:54.847 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Method]
+2025-07-23 16:09:54.847 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Path]
+2025-07-23 16:09:54.847 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Query]
+2025-07-23 16:09:54.847 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [ReadBody]
+2025-07-23 16:09:54.847 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [RemoteAddr]
+2025-07-23 16:09:54.848 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-07-23 16:09:54.848 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Weight]
+2025-07-23 16:09:54.848 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-07-23 16:09:55.067 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2025-07-23 16:09:55.068 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2025-07-23 16:09:55.433 [,,] [main] INFO  o.s.b.w.e.netty.NettyWebServer - [start,126] - Netty started on port 10080 (http)
+2025-07-23 16:09:55.633 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2025-07-23 16:09:55.634 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2025-07-23 16:09:56.462 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,61] - Ready to get current node abilities...
+2025-07-23 16:09:56.464 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,89] - Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+2025-07-23 16:09:56.465 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,94] - Initialize current abilities finish...
+2025-07-23 16:09:56.466 [,,] [main] INFO  c.a.n.c.a.d.NacosAbilityManagerHolder - [initAbilityControlManager,85] - [AbilityControlManager] Successfully initialize AbilityControlManager
+2025-07-23 16:09:56.514 [,,] [main] INFO  c.a.c.n.r.NacosServiceRegistry - [register,76] - nacos registry, DEFAULT_GROUP gateway 192.168.0.24:10080 register finished
+2025-07-23 16:09:56.650 [,,] [main] INFO  com.jml1024.Gateway - [logStarted,59] - Started Gateway in 5.352 seconds (process running for 5.978)
+2025-07-23 16:12:59.889 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2025-07-23 16:12:59.894 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2025-07-23 16:12:59.895 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,55] - Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2025-07-23 16:12:59.904 [,,] [main] INFO  c.a.n.client.logging.NacosLogging - [initLoggingAdapter,52] - Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+2025-07-23 16:12:59.971 [,,] [background-preinit] INFO  o.h.validator.internal.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-23 16:13:01.290 [,,] [main] INFO  com.jml1024.Gateway - [logStartupProfileInfo,658] - The following 1 profile is active: "dev"
+2025-07-23 16:13:02.118 [,,] [main] INFO  o.s.cloud.context.scope.GenericScope - [setSerializationId,280] - BeanFactory id=cdd75c4e-0b5e-3c39-ab23-364e060028ea
+2025-07-23 16:13:03.324 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [After]
+2025-07-23 16:13:03.324 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Before]
+2025-07-23 16:13:03.324 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Between]
+2025-07-23 16:13:03.325 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Cookie]
+2025-07-23 16:13:03.325 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Header]
+2025-07-23 16:13:03.325 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Host]
+2025-07-23 16:13:03.325 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Method]
+2025-07-23 16:13:03.326 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Path]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Query]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [ReadBody]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [RemoteAddr]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [Weight]
+2025-07-23 16:13:03.327 [,,] [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - [lambda$initFactories$1,89] - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-07-23 16:13:03.594 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2025-07-23 16:13:03.594 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2025-07-23 16:13:03.986 [,,] [main] INFO  o.s.b.w.e.netty.NettyWebServer - [start,126] - Netty started on port 10080 (http)
+2025-07-23 16:13:04.160 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2025-07-23 16:13:04.161 [,,] [main] INFO  c.a.n.p.a.s.c.ClientAuthPluginManager - [init,56] - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2025-07-23 16:13:04.998 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,61] - Ready to get current node abilities...
+2025-07-23 16:13:05.000 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,89] - Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+2025-07-23 16:13:05.002 [,,] [main] INFO  c.a.n.c.a.AbstractAbilityControlManager - [initAbilityTable,94] - Initialize current abilities finish...
+2025-07-23 16:13:05.003 [,,] [main] INFO  c.a.n.c.a.d.NacosAbilityManagerHolder - [initAbilityControlManager,85] - [AbilityControlManager] Successfully initialize AbilityControlManager
+2025-07-23 16:13:05.052 [,,] [main] INFO  c.a.c.n.r.NacosServiceRegistry - [register,76] - nacos registry, DEFAULT_GROUP gateway 192.168.0.24:10080 register finished
+2025-07-23 16:13:05.181 [,,] [main] INFO  com.jml1024.Gateway - [logStarted,59] - Started Gateway in 6.472 seconds (process running for 7.301)
